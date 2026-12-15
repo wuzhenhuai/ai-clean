@@ -1,0 +1,30 @@
+{
+  "project": "镜片反光斑位移现场求取的通道通行人脸识别系统",
+  "version": "v1.1",
+  "task": "T-12 公开数据接入验证",
+  "date": "2026年12月15日",
+  "random_seed": 20261201,
+  "datasets_registered": 6,
+  "noncommercial": 3,
+  "annotation_sample": "sample/open_frames.csv，按公开数据集标注规格生成，不含第三方原始图像",
+  "describe": {
+    "dataset_codes": [
+      "DS-1",
+      "DS-2",
+      "DS-5",
+      "DS-6"
+    ],
+    "frames": 360,
+    "passes": 6,
+    "spot_annotations": 1440,
+    "frame_rate": 25
+  },
+  "passes": 6,
+  "mean_A_norm": 1.5199,
+  "mean_kappa": 0.5533,
+  "mean_cond": 3.5279,
+  "mean_drift_px": 0.1438,
+  "figure": "open_dataset_show.png",
+  "flow_figure": "open_dataset_flow.png",
+  "elapsed_s": 8.25
+}

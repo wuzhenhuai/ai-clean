@@ -1,0 +1,6 @@
+# 辅助工作目录与临时文件
+.workbuddy/
+*.pyc
+__pycache__/
+.DS_Store
+Thumbs.db

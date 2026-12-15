@@ -1,0 +1,10 @@
+﻿公开数据集标注字段,对应步骤,本方案输入,承接模块,状态
+人脸框与五点关键点、瞳间距,S1,规整坐标系基准点与尺度,geometry.py、data_generator.py,已接入
+镜片域掩膜 lenses、shadows,S1,镜片椭圆域与佩戴判定,geometry.py,已接入
+反光热点、glare mask、光斑中心,S2,候选斑二阶矩模板与斑心,spot_detector.py,已接入
+帧序列与帧间身份标签,S2、S5,单峰与位置一致判据、归属判别,spot_detector.py、hypothesis_test.py,已接入
+关键点帧间变化或头部姿态,S3,三路归一化姿态观测量,pose_observer.py、displacement_model.py,已接入
+连续帧对与运动类型标注,S4,分段判据与噪声在线反演,noise_inversion.py,已接入
+成对反光图与干净图,S6、S7,遮蔽带权重对照、真实观测像素取用,masking_band.py、frame_borrowing.py,已接入
+同身份戴镜与非戴镜特征,S10,注册侧双模板匹配得分对数比,dual_template.py,已接入
+身份标签与人工复核标注,表3、表6,判别样本集与端到端分组统计,ablation.py、dual_template.py,已接入

@@ -1,0 +1,23 @@
+﻿公式编号,算例项,说明书算例或判据,代码实算值,调用函数
+式(2),前界面弧长，毫米,4.6,4.5760,front_surface_arc
+式(3),尺度放大系数 K,3.5,3.5200,DisplacementModel.response
+式(5),透视项模，无量纲,0.035×ρ,0.0314,DisplacementModel.perspective_term
+式(7),定位噪声标准差 σu,0.030,0.0300,NoiseInversion.invert
+式(16),可分辨下限 δmin,0.054,0.0537,HypothesisTest.resolvable_limit
+式(18),预测不确定度 σpred,0.04,0.0406,prediction_uncertainty
+式(19),沿滑动方向长半轴,0.041,0.0405,long_semiaxis
+式(21),归一化半宽，代价比4,1.00,0.9837,solve_normalized_halfwidth
+式(21),归一化半宽，代价比10,1.43,1.4317,solve_normalized_halfwidth
+式(20),最优处总期望损失,小于邻域,2.2687,expected_loss
+式(20),最优处损失低于邻域,成立,2.2687 / 2.7484,expected_loss
+式(22),骨架处遮蔽带权重,接近1,0.9599,transition_weight
+式(23),零残差像素信任权重,1.000,1.0000,pixel_trust
+式(24),加权数据项，启用遮蔽与不启用遮蔽,前者不大于后者,12.8867 / 16.2700,weighted_data_term
+式(25),传输误差 τ,由转角差与配准残差给出,0.0376,transport_error
+式(26),借入收益 G,正值方可取用,0.5224,borrow_gain
+式(27),取用可信度 ωb,取值0到1,0.0001,borrow_confidence
+式(30),临界长度 Rc,由失效概率与显著性水平给出,1.5372,critical_length
+式(31),累积对数比上界,由运行点给出,1201.2500,DualTemplateMatcher
+式(31),累积对数比下界,由运行点给出,0.0390,DualTemplateMatcher
+式(29),激励方向模,1.000,1.0000,excitation_direction
+式(1),等分方向法向模,1.000,1.0000,bisector_normal

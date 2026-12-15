@@ -1,0 +1,6 @@
+﻿判据编号,判据内容,步骤,承接代码位置,引入版本
+判据C1,搜索邻域半径取3倍预测不确定度，峰值偏差不超过3倍预测不确定度,S2,lens_glint/spot_detector.py::CandidateSpotMatcher.match,v0.3
+判据C2,转角引起的位移模大于3倍定位噪声归转动段，平移量大于3倍定位噪声而转角低于该值归平移段,S4,lens_glint/noise_inversion.py::NoiseInversion.segment,v0.5
+判据C3,窗口长度取本次通行累积样本数的三分之一,S4,lens_glint/noise_inversion.py::NoiseInversion.invert,v0.5
+判据C4,迭代至权重向量变化小于1%或达到10次为止,S4,lens_glint/local_regression.py::LocalRegression.fit,v0.5
+判据C5,取用比例上限由聚合不确定度的临界条件反解,S7,lens_glint/frame_borrowing.py::borrow_ratio_limit,v0.8

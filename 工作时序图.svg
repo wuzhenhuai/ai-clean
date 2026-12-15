@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1420" height="1060" viewBox="0 0 1420 1060" style="background:#FFFFFF;">
+<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L0,6 L7,3 z" fill="#37474F"/></marker></defs>
+<rect x="20" y="20" width="1380" height="1020" rx="0" fill="#FFFFFF" stroke="#90A4AE" stroke-width="1"/>
+<text x="710" y="52" font-family="SimHei, Microsoft YaHei, sans-serif" font-size="20" text-anchor="middle" font-weight="bold" fill="#181818">一次通行的处理时序图</text>
+<text x="710" y="78" font-family="SimHei, Microsoft YaHei, sans-serif" font-size="13" text-anchor="middle" font-weight="normal" fill="#546E7A">相机帧率25帧每秒　有效采集窗口1.0秒至2.0秒　对应25帧至50帧</text>
+<rect x="28" y="100" width="124" height="46" rx="3" fill="#E3F2FD" stroke="#1976D2" stroke-width="1"/>
+<text x="90" y="129" font-family="SimHei, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#181818">图像采集单元</text>
+<line x1="90" y1="146" x2="90" y2="990" stroke="#B0BEC5" stroke-width="1" stroke-dasharray="4,4"/>
+<rect x="28" y="990" width="124" height="30" rx="3" fill="#ECEFF1" stroke="#90A4AE" stroke-width="1"/>
+<text x="90" y="1010" font-family="SimHei, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#181818">图像采集单元</text>
+<rect x="163" y="100" width="124" height="46" rx="3" fill="#E3F2FD" stroke="#1976D2" stroke-width="1"/>
+<text x="225" y="129" font-family="SimHei, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#181818">基准点定位单元</text>
+<line x1="225" y1="146" x2="225" y2="990" stroke="#B0BEC5" stroke-width="1" stroke-dasharray="4,4"/>
+<rect x="163" y="990" width="124" height="30" rx="3" fill="#ECEFF1" stroke="#90A4AE" stroke-width="1"/>
+<text x="225" y="1010" font-family="SimHei, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#181818">基准点定位单元</text>
+<rect x="298" y="100" width="124" height="46" rx="3" fill="#E3F2FD" stroke="#1976D2" stroke-width="1"/>
+<text x="360" y="129" font-family="SimHei, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#181818">佩戴判定与建系单元</text>
+<line x1="360" y1="146" x2="360" y2="990" stroke="#B0BEC5" stroke-width="1" stroke-dasharray="4,4"/>
+<rect x="298" y="990" width="124" height="30" rx="3" fill="#ECEFF1" stroke="#90A4AE" stroke-width="1"/>
+<text x="360" y="1010" font-family="SimHei, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#181818">佩戴判定与建系单元</text>
+<rect x="433" y="100" width="124" height="46" rx="3" fill="#E3F2FD" stroke="#1976D2" stroke-width="1"/>
+<text x="495" y="129" font-family="SimHei, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#181818">斑提取单元</text>
+<line x1="495" y1="146" x2="495" y2="990" stroke="#B0BEC5" stroke-width="1" stroke-dasharray="4,4"/>
+<rect x="433" y="990" width="124" height="30" rx="3" fill="#ECEFF1" stroke="#90A4AE" stroke-width="1"/>
+<text x="495" y="1010" font-family="SimHei, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#181818">斑提取单元</text>
+<rect x="568" y="100" width="124" height="46" rx="3" fill="#E3F2FD" stroke="#1976D2" stroke-width="1"/>
+<text x="630" y="129" font-family="SimHei, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#181818">姿态观测量单元</text>
+<line x1="630" y1="146" x2="630" y2="990" stroke="#B0BEC5" stroke-width="1" stroke-dasharray="4,4"/>
+<rect x="568" y="990" width="124" height="30" rx="3" fill="#ECEFF1" stroke="#90A4AE" stroke-width="1"/>
+<text x="630" y="1010" font-family="SimHei, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#181818">姿态观测量单元</text>
+<rect x="703" y="100" width="124" height="46" rx="3" fill="#E3F2FD" stroke="#1976D2" stroke-width="1"/>
+<text x="765" y="129" font-family="SimHei, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#181818">位移关系求取单元</text>
+<line x1="765" y1="146" x2="765" y2="990" stroke="#B0BEC5" stroke-width="1" stroke-dasharray="4,4"/>
+<rect x="703" y="990" width="124" height="30" rx="3" fill="#ECEFF1" stroke="#90A4AE" stroke-width="1"/>
+<text x="765" y="1010" font-family="SimHei, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#181818">位移关系求取单元</text>
+<rect x="838" y="100" width="124" height="46" rx="3" fill="#E3F2FD" stroke="#1976D2" stroke-width="1"/>
+<text x="900" y="129" font-family="SimHei, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#181818">归属判别单元</text>
+<line x1="900" y1="146" x2="900" y2="990" stroke="#B0BEC5" stroke-width="1" stroke-dasharray="4,4"/>
+<rect x="838" y="990" width="124" height="30" rx="3" fill="#ECEFF1" stroke="#90A4AE" stroke-width="1"/>
+<text x="900" y="1010" font-family="SimHei, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#181818">归属判别单元</text>
+<rect x="973" y="100" width="124" height="46" rx="3" fill="#E3F2FD" stroke="#1976D2" stroke-width="1"/>
+<text x="1035" y="129" font-family="SimHei, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#181818">遮蔽带与位移场单元</text>
+<line x1="1035" y1="146" x2="1035" y2="990" stroke="#B0BEC5" stroke-width="1" stroke-dasharray="4,4"/>
+<rect x="973" y="990" width="124" height="30" rx="3" fill="#ECEFF1" stroke="#90A4AE" stroke-width="1"/>
+<text x="1035" y="1010" font-family="SimHei, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#181818">遮蔽带与位移场单元</text>
+<rect x="1108" y="100" width="124" height="46" rx="3" fill="#E3F2FD" stroke="#1976D2" stroke-width="1"/>
+<text x="1170" y="129" font-family="SimHei, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#181818">跨帧取用与聚合单元</text>
+<line x1="1170" y1="146" x2="1170" y2="990" stroke="#B0BEC5" stroke-width="1" stroke-dasharray="4,4"/>
+<rect x="1108" y="990" width="124" height="30" rx="3" fill="#ECEFF1" stroke="#90A4AE" stroke-width="1"/>
+<text x="1170" y="1010" font-family="SimHei, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#181818">跨帧取用与聚合单元</text>
+<rect x="1243" y="100" width="124" height="46" rx="3" fill="#E3F2FD" stroke="#1976D2" stroke-width="1"/>
+<text x="1305" y="129" font-family="SimHei, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" font-weight="bold" fill="#181818">比对决策单元</text>
+<line x1="1305" y1="146" x2="1305" y2="990" stroke="#B0BEC5" stroke-width="1" stroke-dasharray="4,4"/>
+<rect x="1243" y="990" width="124" height="30" rx="3" fill="#ECEFF1" stroke="#90A4AE" stroke-width="1"/>
+<text x="1305" y="1010" font-family="SimHei, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#181818">比对决策单元</text>
+<line x1="90" y1="180" x2="225" y2="180" stroke="#1565C0" stroke-width="1.4" marker-end="url(#ar)"/>
+<text x="157.5" y="172" font-family="SimHei, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1565C0">连续帧</text>
+<line x1="225" y1="214" x2="360" y2="214" stroke="#1565C0" stroke-width="1.4" marker-end="url(#ar)"/>
+<text x="292.5" y="206" font-family="SimHei, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1565C0">五基准点与定位置信度</text>
+<line x1="360" y1="248" x2="495" y2="248" stroke="#1565C0" stroke-width="1.4" marker-end="url(#ar)"/>
+<text x="427.5" y="240" font-family="SimHei, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1565C0">镜片椭圆域与规整坐标系</text>
+<line x1="495" y1="282" x2="765" y2="282" stroke="#1565C0" stroke-width="1.4" marker-end="url(#ar)"/>
+<text x="630.0" y="274" font-family="SimHei, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1565C0">候选斑与像素级信任权重</text>
+<line x1="630" y1="316" x2="765" y2="316" stroke="#1565C0" stroke-width="1.4" marker-end="url(#ar)"/>
+<text x="697.5" y="308" font-family="SimHei, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1565C0">头部转角增量及可信度</text>
+<line x1="765" y1="350" x2="900" y2="350" stroke="#1565C0" stroke-width="1.4" marker-end="url(#ar)"/>
+<text x="832.5" y="342" font-family="SimHei, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1565C0">位移响应 协方差 两族位移比 两路噪声</text>
+<line x1="900" y1="384" x2="1035" y2="384" stroke="#1565C0" stroke-width="1.4" marker-end="url(#ar)"/>
+<text x="967.5" y="376" font-family="SimHei, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1565C0">归属 置信度 所属族</text>
+<line x1="900" y1="418" x2="765" y2="418" stroke="#C62828" stroke-width="1.4" marker-end="url(#ar)" stroke-dasharray="5,4"/>
+<text x="832.5" y="410" font-family="SimHei, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#C62828">胜出比例与可信度回送</text>
+<line x1="1035" y1="452" x2="1170" y2="452" stroke="#1565C0" stroke-width="1.4" marker-end="url(#ar)"/>
+<text x="1102.5" y="444" font-family="SimHei, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1565C0">遮蔽带权重图与帧间位移场</text>
+<line x1="1170" y1="486" x2="1305" y2="486" stroke="#1565C0" stroke-width="1.4" marker-end="url(#ar)"/>
+<text x="1237.5" y="478" font-family="SimHei, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1565C0">按转角分组的比对特征</text>
+<path d="M 1305,520 L 1351,508 L 1351,520" fill="none" stroke="#1565C0" stroke-width="1.3" marker-end="url(#ar)"/>
+<text x="1297" y="516" font-family="SimHei, Microsoft YaHei, sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#1565C0">相似度比对与识别结果</text>
+<line x1="765" y1="566" x2="1035" y2="566" stroke="#1565C0" stroke-width="1.4" marker-end="url(#ar)"/>
+<text x="900.0" y="558" font-family="SimHei, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1565C0">可分辨下限与信息矩阵最小特征向量</text>
+<line x1="1035" y1="600" x2="1305" y2="600" stroke="#1565C0" stroke-width="1.4" marker-end="url(#ar)"/>
+<text x="1170.0" y="592" font-family="SimHei, Microsoft YaHei, sans-serif" font-size="11" text-anchor="middle" font-weight="normal" fill="#1565C0">连续失效超过临界长度时降权</text>
+<path d="M 765,646 L 811,634 L 811,646" fill="none" stroke="#1565C0" stroke-width="1.3" marker-end="url(#ar)"/>
+<text x="757" y="642" font-family="SimHei, Microsoft YaHei, sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#1565C0">边界穿越事件独立反解与互校</text>
+<path d="M 1305,680 L 1351,668 L 1351,680" fill="none" stroke="#1565C0" stroke-width="1.3" marker-end="url(#ar)"/>
+<text x="1297" y="676" font-family="SimHei, Microsoft YaHei, sans-serif" font-size="11" text-anchor="end" font-weight="normal" fill="#1565C0">双模板对数比累积越过上下界时终止</text>
+<text x="60" y="750" font-family="SimHei, Microsoft YaHei, sans-serif" font-size="15" text-anchor="start" font-weight="bold" fill="#181818">时序要点</text>
+<text x="60" y="780" font-family="SimHei, Microsoft YaHei, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#37474F">一　遮蔽带在帧间位移场求解之前作为数据项权重施加，反光斑伪运动不进入位移场</text>
+<text x="60" y="808" font-family="SimHei, Microsoft YaHei, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#37474F">二　位移关系现场求取单元接收判别单元回送的胜出比例与可信度，构成反馈支路</text>
+<text x="60" y="836" font-family="SimHei, Microsoft YaHei, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#37474F">三　借入收益为正者方可取用，取用像素保留来源帧转角标签与取用可信度</text>
+<text x="60" y="864" font-family="SimHei, Microsoft YaHei, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#37474F">四　边界穿越事件用累计转角反解位移响应模，与逐帧位移回归的误差来源不同</text>
+<text x="60" y="892" font-family="SimHei, Microsoft YaHei, sans-serif" font-size="12" text-anchor="start" font-weight="normal" fill="#37474F">五　鼻尖不可见时由剩余观测量给出转角增量并下调可信度，遮蔽带骨架长度相应放宽</text>
+</svg>

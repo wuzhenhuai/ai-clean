@@ -1,0 +1,94 @@
+[2026-07-06] d268cc7 v0.1 建立工程骨架与可复现帧序列生成
+ .gitignore             |   4 +
+ README.md              |  34 ++++++++
+ config.py              | 117 ++++++++++++++++++++++++++
+ data_generator.py      | 220 +++++++++++++++++++++++++++++++++++++++++++++++++
+ lens_glint/__init__.py |   6 ++
+ main.py                |  49 +++++++++++
+ requirements.txt       |   2 +
+ utils.py               |  88 ++++++++++++++++++++
+ 8 files changed, 520 insertions(+)
+
+[2026-07-20] 4bd5cab v0.2 实现佩戴判定与规整坐标系，校准分段统计口径
+ data_generator.py      |   2 +-
+ lens_glint/geometry.py | 112 +++++++++++++++++++++++++++++++++++++++++++++++++
+ main.py                |  23 +++++++---
+ 3 files changed, 130 insertions(+), 7 deletions(-)
+
+[2026-08-03] 63f35dd v0.3 实现候选斑提取与二阶矩模板相关匹配
+ lens_glint/spot_detector.py | 125 ++++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 125 insertions(+)
+
+[2026-08-17] 2d981ee v0.4 建立位移关系模型与三路姿态观测量
+ lens_glint/displacement_model.py | 105 +++++++++++++++++++++++++++++++++++++++
+ lens_glint/pose_observer.py      |  97 ++++++++++++++++++++++++++++++++++++
+ 2 files changed, 202 insertions(+)
+
+[2026-08-31] 14127e3 v0.5 实现噪声在线反演与局部加权稳健回归
+ lens_glint/local_regression.py | 147 +++++++++++++++++++++++++++++++++++++++++
+ lens_glint/noise_inversion.py  | 105 +++++++++++++++++++++++++++++
+ 2 files changed, 252 insertions(+)
+
+[2026-09-14] 2977389 v0.6 实现三假设判别与两族互校
+ lens_glint/hypothesis_test.py | 139 ++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 139 insertions(+)
+
+[2026-09-28] cb93e9d v0.7 实现梭形前馈遮蔽带与加权帧间位移场求解
+ lens_glint/masking_band.py  | 140 ++++++++++++++++++++++++++++++++++++++++++++
+ lens_glint/weighted_flow.py |  85 +++++++++++++++++++++++++++
+ 2 files changed, 225 insertions(+)
+
+[2026-10-12] 1cecb85 v0.8 实现跨帧取用与按转角分组的可信度加权聚合
+ lens_glint/feature_aggregation.py | 104 ++++++++++++++++++++++++++
+ lens_glint/frame_borrowing.py     | 150 ++++++++++++++++++++++++++++++++++++++
+ 2 files changed, 254 insertions(+)
+
+[2026-10-26] 5a4180e v0.9 实现边界穿越、激励旁路、注册侧双模板
+ lens_glint/boundary_crossing.py | 63 +++++++++++++++++++++++++++++++++++++
+ lens_glint/dual_template.py     | 48 ++++++++++++++++++++++++++++
+ lens_glint/excitation_bypass.py | 70 +++++++++++++++++++++++++++++++++++++++++
+ 3 files changed, 181 insertions(+)
+
+[2026-11-18] b1c1a3b v1.0 集成完整流水线、消融实验、可视化与一键复现
+ README.md                   |  46 ++++++++---
+ ablation.py                 | 142 +++++++++++++++++++++++++++++++++
+ lens_glint/spot_detector.py |  13 +--
+ main.py                     |  79 ++++++++----------
+ pipeline.py                 | 189 ++++++++++++++++++++++++++++++++++++++++++++
+ reproduce.py                | 122 ++++++++++++++++++++++++++++
+ visualization.py            | 153 +++++++++++++++++++++++++++++++++++
+ 7 files changed, 682 insertions(+), 62 deletions(-)
+
+[2026-11-18] 43edfcc docs 补充版本变更说明与分支标签核验方法
+ CHANGELOG.md | 87 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 87 insertions(+)
+
+[2026-12-15] 6f73e45 v1.1 公开数据资源接入与运行验证
+ CHANGELOG.md                        |   19 +-
+ open_dataset/__init__.py            |   16 +
+ open_dataset/adapter.py             |  197 +++++
+ open_dataset/datasets.py            |  107 +++
+ open_dataset/run_open_dataset.py    |  270 +++++++
+ open_dataset/sample/open_frames.csv | 1441 +++++++++++++++++++++++++++++++++++
+ 6 files changed, 2048 insertions(+), 2 deletions(-)
+
+[2026-12-15] 13cdeaf v1.2 说明书公式编号索引与代码标注
+ CHANGELOG.md                     |  16 ++-
+ README.md                        |  17 ++-
+ formula_index.py                 | 289 +++++++++++++++++++++++++++++++++++++++
+ lens_glint/boundary_crossing.py  |   4 +-
+ lens_glint/displacement_model.py |  20 +--
+ lens_glint/dual_template.py      |   5 +-
+ lens_glint/excitation_bypass.py  |   5 +-
+ lens_glint/frame_borrowing.py    |   9 +-
+ lens_glint/hypothesis_test.py    |  12 +-
+ lens_glint/local_regression.py   |  14 +-
+ lens_glint/masking_band.py       |  34 ++++-
+ lens_glint/noise_inversion.py    |  10 +-
+ lens_glint/pose_observer.py      |   6 +-
+ lens_glint/spot_detector.py      |   3 +-
+ lens_glint/weighted_flow.py      |  33 ++++-
+ main.py                          |   7 +-
+ pipeline.py                      |   5 +-
+ reproduce.py                     |  49 +++++--
+ 18 files changed, 469 insertions(+), 69 deletions(-)

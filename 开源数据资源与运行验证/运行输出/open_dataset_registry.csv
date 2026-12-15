@@ -1,0 +1,7 @@
+﻿编号,名称,出处,许可与获取状态,规模,对应步骤,用途
+DS-1,MeGlass 戴镜人脸评测集,github.com/cleardusk/MeGlass,仓库公开，数据许可需在仓库确认，接入前须核验收取条件,同身份戴镜与非戴镜人脸评测集,S1、S10、表6,注册侧双模板与戴镜分组统计的评测协议参照
+DS-2,OcuBench 眼镜反光去除基准,github.com/NTU-AI4X/OcuFlow,代码与数据发布中，接入前须确认发布状态与许可,10280 合成对、732 伪对、458 真实测试图,S2、S6、表3,候选斑提取与遮蔽带权重图的对照基准
+DS-3,pbfg 眩光与眩光斑数据集,github.com/cgskku/pbfg,CC BY-NC-SA 4.0，非商业许可，仅作方法参照,2600 眩光数据、4000 眩光斑数据,S2、S6,亮斑二阶矩与遮蔽带代价取值的参照
+DS-4,nighteyes 夜间多光斑数据集,github.com/vbmaq/nighteyes,CC BY-NC 4.0，非商业许可，仅作方法参照,夜间多光斑图像与身份保持对应标注,S2、S5、图9,单峰与位置一致判据、帧间身份保持的参照
+DS-5,glasses-detector 镜片分割标注,github.com/mantasu/glasses-detector,MIT,眼镜分类、检测与镜片阴影分割数据,S1、图5,镜片椭圆域与佩戴判定的前级参照
+DS-6,CelebA 人脸属性标注,mmlab.ie.cuhk.edu.hk/projects/CelebA.html,研究用途，非商业，接入前须确认使用条款,202599 张人脸图像、40 项属性，含 Eyeglasses 属性,S1、表6,戴镜与非戴镜分组统计口径的参照
